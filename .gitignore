@@ -41,3 +41,6 @@ models/
 Thumbs.db
 .idea/
 .vscode/
+
+# CodeGraph local index (rebuilt per machine with `codegraph init`)
+.codegraph/
